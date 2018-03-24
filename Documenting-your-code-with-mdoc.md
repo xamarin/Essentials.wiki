@@ -11,3 +11,7 @@ To simplify the process, we have a _msbuild_ target that can be run to generate 
 3. You can edit the .xml files in any text editor.  The [DocWriter](https://github.com/xamarin/DocWriter) tool can be used to help make editing these files a bit easier.
 
 4. Commit your xml file changes as part of your pull request.
+
+## What to write
+
+1. If a method throws an exception please document this in the **Remarks** area.
