@@ -1,1 +1,0 @@
-Feature specific FAQ's can be found here.
