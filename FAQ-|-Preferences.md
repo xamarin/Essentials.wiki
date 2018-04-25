@@ -8,7 +8,7 @@ const string MyKey = "dt_key";
 
 public DateTime SavedDateTime
 {
-    get => new DateTime(Preferences.Get(MyKey, DateTime.UtcNow.Ticks, DateTimeKind.Utc)); 
+    get => new DateTime(Preferences.Get(MyKey, DateTime.UtcNow.Ticks), DateTimeKind.Utc); 
     set => Preferences.Set(MyKey, value.ToUniversalTime().Ticks); 
 }
 ```
