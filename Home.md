@@ -9,4 +9,5 @@ Welcome to the wiki!  Here you will find essential links to help contribute to t
 - [Feature Support (Device vs Simulator)](Feature-Support)
 
 # Feature FAQ
+- [Essentials](FAQ-%7C-Essentials)
 - [Preferences](FAQ-%7C-Preferences)
