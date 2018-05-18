@@ -9,16 +9,20 @@ When testing features they may work different on device or on simulator. Here is
 | Compass | ✓ | ✓ |
 | Connectivity | ✓ | ✓ |
 | Data Transfer | ✓ | ✓ |
+| Device Display Info| ✓ | ✓ |
+| Device Info| ✓ | ✓ |
 | File System Helpers | ✓ | ✓ |
+| Flashlight | ✓ |  |
 | Email | ✓ | ✓ |
 | Geocoding | ✓ | ✓ |
 | Geolocation | ✓ | ✓ |
 | Magnetometer | ✓ | ✓ |
 | Open Browser | ✓ | ✓ |
-| Permissions | ✓ | ✓ |
-| Phone Dialer | ✓ | ✓ |
+| Phone Dialer | ✓ | Android|
 | Preferences | ✓ | ✓ |
 | Screen Lock | ✓ | ✓ |
-| Secure Storage | ✓ | Android/UWP |
-| SMS | ✓ | ✓ |
+| Secure Storage | ✓ | ✓ (iOS need entitlements) |
+| SMS | ✓ | Android |
 | Text-to-Speech | ✓ | ✓ |
+| Version Tracking | ✓ | ✓ |
+| Vibrate |  |  |
