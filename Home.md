@@ -3,6 +3,9 @@ Welcome to the wiki!  Here you will find essential links to help contribute to t
 # Reporting Bugs & Feature Requests
 - [Proposing New Features](Proposing-New-Features)
 
+# Release Notes
+- [Release Notes](Release-Notes)
+
 # Development & Contribution
 - [Issue Label Descriptions](Issue-Labels)
 - [Documenting Code](Documenting-your-code-with-mdoc)
