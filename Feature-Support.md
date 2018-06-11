@@ -25,4 +25,4 @@ When testing features they may work different on device or on simulator. Here is
 | SMS | ✓ | Android |
 | Text-to-Speech | ✓ | ✓ |
 | Version Tracking | ✓ | ✓ |
-| Vibrate |  |  |
+| Vibrate | ✓ |  |
