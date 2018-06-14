@@ -1,7 +1,7 @@
 ## Release Notes
 Below you will find detailed release notes for Xamarin.Essentials.
 
-## 0.7.0-preview
+## 0.7.0.17-preview
 This release adds new APIs and additional enhancements.
 
 * [GH-245](https://github.com/xamarin/Essentials/issues/245) Add Orientation Sensor API. 
