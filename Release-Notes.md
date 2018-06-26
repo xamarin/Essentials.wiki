@@ -1,6 +1,20 @@
 ## Release Notes
 Below you will find detailed release notes for Xamarin.Essentials.
 
+## 0.8.0-preview (unreleases)
+
+* [GH-294](https://github.com/xamarin/Essentials/issues/294) Geolocation - Added Altitude [#329](https://github.com/xamarin/Essentials/issues/329)
+* [GH-291](https://github.com/xamarin/Essentials/issues/291) Rename Platform to MainThread [#325](https://github.com/xamarin/Essentials/issues/325)
+* [GH-231](https://github.com/xamarin/Essentials/issues/231) **New API** - Open Settings on AppInfo [#328](https://github.com/xamarin/Essentials/issues/328)
+* [GH-310](https://github.com/xamarin/Essentials/issues/310) Android - Update nuget packags to 27.0.2.1 [#311](https://github.com/xamarin/Essentials/issues/311)
+* [GH-304](https://github.com/xamarin/Essentials/issues/304) Secure Storage - Add Remove and RemoveAll [#330](https://github.com/xamarin/Essentials/issues/330)
+
+### Issues Fixed
+* [GH-306](https://github.com/xamarin/Essentials/issues/306) Fix for Calculate Distance between two locations [#307]((https://github.com/xamarin/Essentials/issues/307)
+* [GH-316](https://github.com/xamarin/Essentials/issues/316) Secure Storage - Return null for key with no value [#320](https://github.com/xamarin/Essentials/issues/320)
+* [GH-317](https://github.com/xamarin/Essentials/issues/317) Secure Storage - Fix to broaden accessible query from .6 to .7 [#321](https://github.com/xamarin/Essentials/issues/321)
+* [GH-309](https://github.com/xamarin/Essentials/issues/309) Android - Optimizations to tracking activity state [#323](https://github.com/xamarin/Essentials/issues/323)
+
 ## 0.7.0.17-preview
 This release adds new APIs and additional enhancements.
 
