@@ -10,7 +10,7 @@ Below you will find detailed release notes for Xamarin.Essentials.
 * [GH-304](https://github.com/xamarin/Essentials/issues/304) Secure Storage - Add Remove and RemoveAll [#330](https://github.com/xamarin/Essentials/issues/330)
 
 ### Issues Fixed
-* [GH-306](https://github.com/xamarin/Essentials/issues/306) Fix for Calculate Distance between two locations [#307]((https://github.com/xamarin/Essentials/issues/307)
+* [GH-306](https://github.com/xamarin/Essentials/issues/306) Fix for Calculate Distance between two locations [#307](https://github.com/xamarin/Essentials/issues/307)
 * [GH-316](https://github.com/xamarin/Essentials/issues/316) Secure Storage - Return null for key with no value [#320](https://github.com/xamarin/Essentials/issues/320)
 * [GH-317](https://github.com/xamarin/Essentials/issues/317) Secure Storage - Fix to broaden accessible query from .6 to .7 [#321](https://github.com/xamarin/Essentials/issues/321)
 * [GH-309](https://github.com/xamarin/Essentials/issues/309) Android - Optimizations to tracking activity state [#323](https://github.com/xamarin/Essentials/issues/323)
