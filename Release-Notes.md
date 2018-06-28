@@ -1,7 +1,7 @@
 ## Release Notes
 Below you will find detailed release notes for Xamarin.Essentials.
 
-## 0.8.0-preview (unreleased)
+## 0.8.0-preview
 
 * [GH-294](https://github.com/xamarin/Essentials/issues/294) Geolocation - Added Altitude [#329](https://github.com/xamarin/Essentials/issues/329)
 * [GH-291](https://github.com/xamarin/Essentials/issues/291) Rename Platform to MainThread [#325](https://github.com/xamarin/Essentials/issues/325)
