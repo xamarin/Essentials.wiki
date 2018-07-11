@@ -13,7 +13,7 @@ When testing features they may work different on device or on simulator. Here is
 | Device Info| ✓ | ✓ |
 | File System Helpers | ✓ | ✓ |
 | Flashlight | ✓ |  |
-| Email | ✓ | ✓ |
+| Email | ✓ | Android |
 | Geocoding | ✓ | ✓ |
 | Geolocation | ✓ | ✓ |
 | Magnetometer | ✓ | ✓ |
