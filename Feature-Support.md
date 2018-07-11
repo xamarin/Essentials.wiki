@@ -13,16 +13,16 @@ When testing features they may work different on device or on simulator. Here is
 | Device Info| ✓ | ✓ |
 | File System Helpers | ✓ | ✓ |
 | Flashlight | ✓ |  |
-| Email | ✓ | Android |
+| Email | ✓ | Android/UWP |
 | Geocoding | ✓ | ✓ |
 | Geolocation | ✓ | ✓ |
 | Magnetometer | ✓ | ✓ |
 | Open Browser | ✓ | ✓ |
-| Phone Dialer | ✓ | Android|
+| Phone Dialer | ✓ | Android |
 | Preferences | ✓ | ✓ |
 | Screen Lock | ✓ | ✓ |
-| Secure Storage | ✓ | ✓ (iOS need entitlements) |
-| SMS | ✓ | Android |
+| Secure Storage | ✓ | ✓ (iOS needs entitlements) |
+| SMS | ✓ | Android/UWP |
 | Text-to-Speech | ✓ | ✓ |
 | Version Tracking | ✓ | ✓ |
 | Vibrate | ✓ |  |
