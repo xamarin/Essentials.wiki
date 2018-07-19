@@ -5,6 +5,7 @@ Welcome to the wiki!  Here you will find essential links to help contribute to t
 
 # Release Notes
 - [Release Notes](Release-Notes)
+* [Roadmap](Roadmap)
 
 # Development & Contribution
 - [Issue Label Descriptions](Issue-Labels)
