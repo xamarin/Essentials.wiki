@@ -1,7 +1,19 @@
 ## Release Notes
 Below you will find detailed release notes for Xamarin.Essentials.
 
-## 0.8.0-preview
+## [0.9.0-preview](https://github.com/xamarin/Essentials/milestone/6?closed=1)
+* [GH-366](https://github.com/xamarin/Essentials/issues/366) iOS - now returns specific hw.machine for DeviceInfo.Model  [#395](https://github.com/xamarin/Essentials/issues/395)
+* [GH-365](https://github.com/xamarin/Essentials/issues/365) All - Use Generic EventHandler<T> for all event delegates  [#375](https://github.com/xamarin/Essentials/issues/375)
+* [GH-367](https://github.com/xamarin/Essentials/issues/367) All - Change naming of SensorSpeed.UI and BatterySource.AC [#374](https://github.com/xamarin/Essentials/issues/374)
+* [GH-337](https://github.com/xamarin/Essentials/issues/337) Android - Added "Low Pass Filter" option on android compass by @Mrnikbobjeff  [#354](https://github.com/xamarin/Essentials/issues/354)
+* [GH-388](https://github.com/xamarin/Essentials/issues/388) Android - Provide better exception when Activity is null on Android due to Init not being called. [#396](https://github.com/xamarin/Essentials/issues/396)
+
+### Issues Fixed
+* [GH-343](https://github.com/xamarin/Essentials/issues/343) iOS - Take VerticalAccuracy into consideration when returning iOS Altitude by @dotmorten [#344](https://github.com/xamarin/Essentials/issues/344)
+* [GH-380](https://github.com/xamarin/Essentials/issues/380) Android - Fix issue with "valid handle" in secure storage[#386](https://github.com/xamarin/Essentials/issues/386)
+
+
+## [0.8.0-preview](https://github.com/xamarin/Essentials/milestone/5?closed=1)
 
 * [GH-294](https://github.com/xamarin/Essentials/issues/294) Geolocation - Added Altitude [#329](https://github.com/xamarin/Essentials/issues/329)
 * [GH-291](https://github.com/xamarin/Essentials/issues/291) Rename Platform to MainThread [#325](https://github.com/xamarin/Essentials/issues/325)
@@ -15,7 +27,7 @@ Below you will find detailed release notes for Xamarin.Essentials.
 * [GH-317](https://github.com/xamarin/Essentials/issues/317) Secure Storage - Fix to broaden accessible query from .6 to .7 [#321](https://github.com/xamarin/Essentials/issues/321)
 * [GH-309](https://github.com/xamarin/Essentials/issues/309) Android - Optimizations to tracking activity state [#323](https://github.com/xamarin/Essentials/issues/323)
 
-## 0.7.0.17-preview
+## [0.7.0.17-preview](](https://github.com/xamarin/Essentials/milestone/4?closed=1))
 This release adds new APIs and additional enhancements.
 
 * [GH-245](https://github.com/xamarin/Essentials/issues/245) Add Orientation Sensor API. 
