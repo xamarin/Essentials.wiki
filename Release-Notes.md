@@ -11,6 +11,7 @@ Below you will find detailed release notes for Xamarin.Essentials.
 ### Issues Fixed
 * [GH-343](https://github.com/xamarin/Essentials/issues/343) iOS - Take VerticalAccuracy into consideration when returning iOS Altitude by @dotmorten [#344](https://github.com/xamarin/Essentials/issues/344)
 * [GH-380](https://github.com/xamarin/Essentials/issues/380) Android - Fix issue with "valid handle" in secure storage[#386](https://github.com/xamarin/Essentials/issues/386)
+* Fixed typo in ScreenMetricsChanagedEventArgs -> ScreenMetricsChangedEventArgs
 
 
 ## [0.8.0-preview](https://github.com/xamarin/Essentials/milestone/5?closed=1)
