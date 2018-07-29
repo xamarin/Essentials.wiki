@@ -14,7 +14,7 @@ When testing features they may work different on device or on simulator. Here is
 | File System Helpers | ✓ | ✓ |
 | Flashlight | ✓ |  |
 | Email | ✓ | Android/UWP |
-| Geocoding | ✓ | ✓ |
+| Geocoding | ✓ | iOS/UWP |
 | Geolocation | ✓ | ✓ |
 | Magnetometer | ✓ | ✓ |
 | Open Browser | ✓ | ✓ |
