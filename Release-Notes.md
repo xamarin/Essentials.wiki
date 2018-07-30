@@ -2,6 +2,8 @@
 Below you will find detailed release notes for Xamarin.Essentials.
 
 ## [0.9.0-preview](https://github.com/xamarin/Essentials/milestone/6?closed=1)
+* [GH-287](https://github.com/xamarin/Essentials/issues/287) NEW Maps API to open maps to location or placemark  [#404](https://github.com/xamarin/Essentials/issues/404)
+* [GH-250](https://github.com/xamarin/Essentials/issues/250) NEW Launcher API - used to open generic URIs. [#405](https://github.com/xamarin/Essentials/issues/405)
 * [GH-366](https://github.com/xamarin/Essentials/issues/366) iOS - now returns specific hw.machine for DeviceInfo.Model  [#395](https://github.com/xamarin/Essentials/issues/395)
 * [GH-365](https://github.com/xamarin/Essentials/issues/365) All - Use Generic EventHandler<T> for all event delegates  [#375](https://github.com/xamarin/Essentials/issues/375)
 * [GH-367](https://github.com/xamarin/Essentials/issues/367) All - Change naming of SensorSpeed.UI and BatterySource.AC [#374](https://github.com/xamarin/Essentials/issues/374)
@@ -12,7 +14,8 @@ Below you will find detailed release notes for Xamarin.Essentials.
 * [GH-343](https://github.com/xamarin/Essentials/issues/343) iOS - Take VerticalAccuracy into consideration when returning iOS Altitude by @dotmorten [#344](https://github.com/xamarin/Essentials/issues/344)
 * [GH-380](https://github.com/xamarin/Essentials/issues/380) Android - Fix issue with "valid handle" in secure storage[#386](https://github.com/xamarin/Essentials/issues/386)
 * Fixed typo in ScreenMetricsChanagedEventArgs -> ScreenMetricsChangedEventArgs
-
+* [GH-434](https://github.com/xamarin/Essentials/issues/434) Android: Use unique identifier for each feature for preferences. Resets VersionTracking if used.
+* [GH-419](https://github.com/xamarin/Essentials/issues/419) UWP: Fixes for sensor stops. All: Sync sensor speeds. 
 
 ## [0.8.0-preview](https://github.com/xamarin/Essentials/milestone/5?closed=1)
 
