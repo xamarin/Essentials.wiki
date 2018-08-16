@@ -1,6 +1,18 @@
 ## Release Notes
 Below you will find detailed release notes for Xamarin.Essentials.
 
+## [0.10.0-preview](https://github.com/xamarin/Essentials/milestone/7?closed=1)
+* [GH-453](https://github.com/xamarin/Essentials/issues/453) Fix OnScreenMetricsChanged from being called multiple times if no changes. [#455](https://github.com/xamarin/Essentials/issues/455)
+* [GH-440](https://github.com/xamarin/Essentials/issues/440) iOS Maps only show if set to None for Navigation [#444](https://github.com/xamarin/Essentials/issues/444)
+* [GH-450](https://github.com/xamarin/Essentials/issues/450) Browser now supports uri with port [#452](https://github.com/xamarin/Essentials/issues/452)
+
+* Additional optimiations of all structs to implement IEquatable
+
+### Features
+* [GH-348] Add Barometer Sensor API [#459](https://github.com/xamarin/Essentials/issues/459)
+* Maps - Ability to do navigation on UWP/Android [#444](https://github.com/xamarin/Essentials/issues/444)
+* Geolocation now has Course and Speed on Location [#445](https://github.com/xamarin/Essentials/issues/445)
+
 ## [0.9.1-preview](https://github.com/xamarin/Essentials/milestone/6?closed=1)
 * [GH-287](https://github.com/xamarin/Essentials/issues/287) NEW Maps API to open maps to location or placemark  [#404](https://github.com/xamarin/Essentials/issues/404)
 * [GH-250](https://github.com/xamarin/Essentials/issues/250) NEW Launcher API - used to open generic URIs. [#405](https://github.com/xamarin/Essentials/issues/405)
