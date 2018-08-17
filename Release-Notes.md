@@ -9,7 +9,7 @@ Below you will find detailed release notes for Xamarin.Essentials.
 * Additional optimiations of all structs to implement IEquatable
 
 ### Features
-* [GH-348] Add Barometer Sensor API [#459](https://github.com/xamarin/Essentials/issues/459)
+* [GH-348](https://github.com/xamarin/Essentials/issues/348) Add Barometer Sensor API [#459](https://github.com/xamarin/Essentials/issues/459)
 * Maps - Ability to do navigation on UWP/Android [#444](https://github.com/xamarin/Essentials/issues/444)
 * Geolocation now has Course and Speed on Location [#445](https://github.com/xamarin/Essentials/issues/445)
 
