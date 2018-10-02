@@ -14,3 +14,4 @@ Welcome to the wiki!  Here you will find essential links to help contribute to t
 
 # Feature FAQ
 - [Essentials](FAQ-%7C-Essentials)
+- [Preferences](FAQ-%7C-Preferences)
