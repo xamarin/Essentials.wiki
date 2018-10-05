@@ -1,6 +1,18 @@
 ## Release Notes
 Below you will find detailed release notes for Xamarin.Essentials.
 
+## [0.11.0-preview](https://github.com/xamarin/Essentials/milestone/8?closed=1)
+* [GH-466](https://github.com/xamarin/Essentials/issues/466) Add ToString overrides to help with debugging [#531](https://github.com/xamarin/Essentials/pull/531)
+* [GH-464](https://github.com/xamarin/Essentials/issues/464) SecureStorage Optimizations on iOS for disposing objects [#499](https://github.com/xamarin/Essentials/pull/499)
+* [GH-523](https://github.com/xamarin/Essentials/issues/523)iOS Fix exception when info.Pist doesn't have key in AppInfo [#525](https://github.com/xamarin/Essentials/pull/525)
+* [GH-383](https://github.com/xamarin/Essentials/issues/383) Support for multiple recipients when sending SMS [#484](https://github.com/xamarin/Essentials/pull/484)
+* [GH-492](https://github.com/xamarin/Essentials/issues/492) Fix Android P string parsing of version number, now returns 9.0 [#491](https://github.com/xamarin/Essentials/pull/491)
+* [GH-260](https://github.com/xamarin/Essentials/issues/260) Integrated sourcelink [#260](https://github.com/xamarin/Essentials/pull/260)
+* [GH-476](https://github.com/xamarin/Essentials/issues/476) Geolocation updates to ensure geolocation is turned on [#488](https://github.com/xamarin/Essentials/pull/488)
+* [GH-464](https://github.com/xamarin/Essentials/issues/464) Ensure Invariant Culture is used in text to speech api [#483](https://github.com/xamarin/Essentials/pull/483)
+* [GH-373](https://github.com/xamarin/Essentials/issues/373) Ensure permission prompts happen on UI thread. [#487](https://github.com/xamarin/Essentials/pull/487)
+* [GH-474](https://github.com/xamarin/Essentials/issues/474)  All structs now implement IEquality [#474](https://github.com/xamarin/Essentials/pull/474)
+
 ## [0.10.0-preview](https://github.com/xamarin/Essentials/milestone/7?closed=1)
 * [GH-453](https://github.com/xamarin/Essentials/issues/453) Fix OnScreenMetricsChanged from being called multiple times if no changes. [#455](https://github.com/xamarin/Essentials/issues/455)
 * [GH-440](https://github.com/xamarin/Essentials/issues/440) iOS Maps only show if set to None for Navigation [#444](https://github.com/xamarin/Essentials/issues/444)
