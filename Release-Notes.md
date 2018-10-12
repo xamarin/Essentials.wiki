@@ -2,6 +2,7 @@
 Below you will find detailed release notes for Xamarin.Essentials.
 
 ## [0.11.0-preview](https://github.com/xamarin/Essentials/milestone/8?closed=1)
+* [GH-448](https://github.com/xamarin/Essentials/issues/448) Fix exception in SecureStorage when backup is turned on for newer devices
 * [GH-466](https://github.com/xamarin/Essentials/issues/466) Add ToString overrides to help with debugging [#531](https://github.com/xamarin/Essentials/pull/531)
 * [GH-464](https://github.com/xamarin/Essentials/issues/464) SecureStorage Optimizations on iOS for disposing objects [#499](https://github.com/xamarin/Essentials/pull/499)
 * [GH-523](https://github.com/xamarin/Essentials/issues/523)iOS Fix exception when info.Pist doesn't have key in AppInfo [#525](https://github.com/xamarin/Essentials/pull/525)
