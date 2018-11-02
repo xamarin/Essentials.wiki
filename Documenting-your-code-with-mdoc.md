@@ -6,7 +6,7 @@ To simplify the process, we have a _msbuild_ target that can be run to generate 
 
 1. The mdoc target will only add/update placeholders and not remove them for public types and members, so it's important to make sure your public api code is final before running the target.
 
-2. Run `msbuild /t:MDocUpdateDocs Xamarin.Essentials/Xamarin.Essentials.csproj` which will update existing mdoc xml files and generate new ones for new types.
+2. Run `msbuild /m /restore /v:m /t:rebuild;mdocupdatedocs /p:Configuration=Release Xamarin.Essentials/Xamarin.Essentials.csproj` which will update existing mdoc xml files and generate new ones for new types.
 
 3. You can edit the .xml files in any text editor.  The [DocWriter](https://github.com/xamarin/DocWriter) tool can be used to help make editing these files a bit easier.
 
