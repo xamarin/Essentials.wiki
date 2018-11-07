@@ -1,6 +1,47 @@
 ## Release Notes
 Below you will find detailed release notes for Xamarin.Essentials.
 
+## 1.0.0
+* `DeviceIdiom`: now supports Watch on Android
+* `SecureStorage`: Several fixes for older devices
+* `UnitConverters`: New static helpers that convert units!
+
+### Migrating to 1.0.0
+There were several breaking changes from earlier preview versions of Xamarin.Essentials. Here is a guide on transitioning:
+
+* **All Sensors**: Throw an `InvalidOperationException` if already monitoring
+* **AppInfo**: `OpenSettings` is now `ShowSettingsUI`
+* **Barometer**: `Pressure` is now `PressureInHectopascals`
+* **Battery**: If no battery 1 is returned for charge level
+* **Battery**: `BatteryChangedEventArgs` is now `BatteryInfoChangedEventArgs`
+* **Browser**: `OpenAsync` now returns a boolean if launched successfully
+* **Browser**: `BrowserLaunchMode.SystemPrefered` is now 0 and `External` is 1 
+* **Clipboard**: `SetText` is now `SetTextAsync`
+* **Compass**: `ApplyLowPassFilter` is removed and now a parameter for Start
+* **Connectivity**: `Profiles` is now `ConnectionProfiles`
+* **Connectivity**: `WiMAX` is removed and now returns `Cellular` for `ConnectionProfile`
+* **Connectivity**: `Other` is now `Unknown` for `ConnectionProfile` and 0
+* **DeviceInfo.Idioms**: `DeviceInfo.Idioms` no longer exists and is now `DeviceIdiom`
+* **DeviceInfo.Platforms**: `DeviceInfo.Platforms` no longer exist and is now `DevicePlatform`
+* **DeviceDisplay**: `ScreenMetrics` property is now `MainDisplayInfo`
+* **DeviceDisplay**: `ScreenMetrics` struct is now `DisplayInfo`
+* **DeviceDisplay**: `ScreenRotation` is now `DisplayRotation`
+* **DeviceDisplay**: `ScreenOrientation` is now `DisplayRotation` and returns Unknown if not known
+* **DeviceDisplay**: `ScreenMetricsChanged` is now `MainDisplayInfoChanged`
+* **DeviceDisplay**: `ScreenMetricsChangedEventArgs` is now `DisplayInfoChangedEventArgs`
+* **Geocoding**: `MapKey` for UWP is now `Platform.MapServiceToken` and only available in the UWP platform
+* **Geolocation**: `GeolocationAccuracy` now has a Default, which is Medium
+* **Location**: `CalculateDistance` parameters have changed, take in (LatitudeStart, LongitudeStart, LatitudeEnd, LongitudeEnd) for consistency.
+* **Maps**: `Maps` is now `Map`
+* **Maps**: `MapDirectionMode` is now `NavigationMode`
+* **Maps**: `MapsLaunchOptions` is now `MapLaunchOptions`
+* **Platform**: No longer exists in the .net standard library
+* **Power**: `EnergySaver` is now located in `Battery`
+* **ScreenLock**: Has moved into `DeviceDisplay` and is a single property `KeepScreenOn`
+* **SensorSpeed**: `Normal` is now `Default` for all sensors
+* **TextToSpeech**: `SpeakSettings` is now `SpeechOptions`
+
+
 ## [0.11.0-preview](https://github.com/xamarin/Essentials/milestone/8?closed=1)
 * [GH-448](https://github.com/xamarin/Essentials/issues/448) Fix exception in SecureStorage when backup is turned on for newer devices
 * [GH-466](https://github.com/xamarin/Essentials/issues/466) Add ToString overrides to help with debugging [#531](https://github.com/xamarin/Essentials/pull/531)
