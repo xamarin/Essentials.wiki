@@ -21,6 +21,7 @@ There were several breaking changes from earlier preview versions of Xamarin.Ess
 * **Connectivity**: `Profiles` is now `ConnectionProfiles`
 * **Connectivity**: `WiMAX` is removed and now returns `Cellular` for `ConnectionProfile`
 * **Connectivity**: `Other` is now `Unknown` for `ConnectionProfile` and 0
+* **Data Transfer**: Renamed to `Share`
 * **DeviceInfo.Idioms**: `DeviceInfo.Idioms` no longer exists and is now `DeviceIdiom`
 * **DeviceInfo.Platforms**: `DeviceInfo.Platforms` no longer exist and is now `DevicePlatform`
 * **DeviceDisplay**: `ScreenMetrics` property is now `MainDisplayInfo`
