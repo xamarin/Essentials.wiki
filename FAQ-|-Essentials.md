@@ -8,5 +8,12 @@ Some developers prefer an interface based programming model for dependency injec
 
 Additionally, we found most developers create their own interfaces even when using a library that have interfaces. They do this so they have control over the APIs they actually use, which may be a very small percentage of the overall APIs in the library. Creating your own IXamarinEssentials and exposing only the methods and properties you would like to use gives you more flexibility as Xamarin.Essentials grows and adds additional APIs. Using this type of architecture will enable you to both have dependency injection and work with unit testing.
 
+When running Xamarin.Essentials APIs on platforms that aren't supported you can check the following:
+
+```csharp
+if(DeviceInfo.Platform == DevicePlatform.Unknown)
+    return;
+```
+
 ## Does Xamarin.Essentials replace plugins?
 Plugins offer a wide variety of cross-platform APIs for developers to use in their applications. Plugins will still continue to grow and flourish as they can offer a wider range of APIs and handle unique scenarios that Xamarin.Essentials may not offer including additional platform support or add features unique to a single platform.
