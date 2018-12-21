@@ -4,6 +4,7 @@ Below you will find detailed release notes for Xamarin.Essentials.
 ## [1.0.1](https://github.com/xamarin/Essentials/milestone/11)
 * [GH-649](https://github.com/xamarin/Essentials/issues/649) Connectivity - Fix for duplicate connection profiles showing up
 * [GH-656](https://github.com/xamarin/Essentials/issues/656) Connectivity - Some Android devices were showing "Local" when in airplane mode.
+* [GH-621](https://github.com/xamarin/Essentials/issues/621) Permissions - Ensure we only call items on main thread when needed.
 
 ## 1.0.0
 * `DeviceIdiom`: now supports Watch on Android
