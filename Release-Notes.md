@@ -1,6 +1,23 @@
 ## Release Notes
 Below you will find detailed release notes for Xamarin.Essentials.
 
+## [1.1.0](https://github.com/xamarin/Essentials/milestone/12)
+### Features
+* [GH-126](https://github.com/xamarin/Essentials/issues/126) Detect Shake API (part of accelerometer)
+* [GH-196](https://github.com/xamarin/Essentials/issues/196) Browser customization for colors and browser title mode
+* [GH-676](https://github.com/xamarin/Essentials/issues/676) New IsFromMockProvider flag on Location from Geolocation
+* [GH-182](https://github.com/xamarin/Essentials/issues/182) Helper libraries for Color/Point/Rect/Size
+
+
+### Bug Fixes
+* [GH-714](https://github.com/xamarin/Essentials/issues/714) Use original string for URI with launcher. 
+* [GH-698](https://github.com/xamarin/Essentials/issues/698) Longer delay to handle Android connectivity changes
+* [GH-704](https://github.com/xamarin/Essentials/issues/704) Better handling of duplicate items on iOS Secure Storage
+* [GH-694](https://github.com/xamarin/Essentials/issues/694) Ensure VS Hyper-V Emulator is marked at Emulator device
+* [GH-636](https://github.com/xamarin/Essentials/issues/636) Optimization on Android Preferences
+
+
+
 ## [1.0.1](https://github.com/xamarin/Essentials/milestone/11)
 * [GH-649](https://github.com/xamarin/Essentials/issues/649) Connectivity - Fix for duplicate connection profiles showing up
 * [GH-656](https://github.com/xamarin/Essentials/issues/656) Connectivity - Some Android devices were showing "Local" when in airplane mode.
