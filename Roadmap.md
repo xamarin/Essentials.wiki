@@ -7,6 +7,9 @@ Our current focus on Xamarin.Essentials is on feature stability first and foremo
 
 Our next major milestone theme is **File Based APIs**. This focus is on adding additional functionality around files and media.
 
+### Feature Flags
+To enable faster development and feedback we release features under feature flags for developers to try and test. While under a feature flag the functionality or API may change.
+
 ## Stay Up To Date
 
 The best way to keep up to date with releases is to follow our [Milestones](https://github.com/xamarin/essentials/milestones). 
