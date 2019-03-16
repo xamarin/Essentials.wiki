@@ -15,7 +15,12 @@ Below you will find detailed release notes for Xamarin.Essentials.
 * [GH-704](https://github.com/xamarin/Essentials/issues/704) Better handling of duplicate items on iOS Secure Storage
 * [GH-694](https://github.com/xamarin/Essentials/issues/694) Ensure VS Hyper-V Emulator is marked at Emulator device
 * [GH-636](https://github.com/xamarin/Essentials/issues/636) Optimization on Android Preferences
+* [GH-707](https://github.com/xamarin/Essentials/issues/707) Don't add empty emails to emails on UWP
 
+### Experimental Features
+* [GH-130](https://github.com/xamarin/Essentials/issues/130) Built in Android File Provider
+* [GH-129](https://github.com/xamarin/Essentials/issues/129) Add file to email as attachment
+* [GH-425](https://github.com/xamarin/Essentials/issues/425) Add file to share API
 
 
 ## [1.0.1](https://github.com/xamarin/Essentials/milestone/11)
