@@ -12,6 +12,7 @@ Welcome to the wiki!  Here you will find essential links to help contribute to t
 - [Documenting Code](Documenting-your-code-with-mdoc)
 - [Feature Support (Device vs Simulator)](Feature-Support)
 
-# Feature FAQ
+# FAQs
 - [Essentials](FAQ-%7C-Essentials)
 - [Preferences](FAQ-%7C-Preferences)
+- [Visual Studio for Mac](FAQ-%7C-Visual-Studio-for-Mac)
