@@ -21,3 +21,5 @@ As you work on the library, you will have to build using the same command line. 
 Once you have made changes to the library and now want to make changes to the samples or tests, you can just run the build from the IDE and deploy the app to devices.
 
 Make sure the correct sample app is set as the startup project, and then click run.
+
+> Before you try and run the samples, you need to make sure the library is built by following the directions above. This is only needed once.
