@@ -1,6 +1,27 @@
 ## Release Notes
 Below you will find detailed release notes for Xamarin.Essentials.
 
+## [1.2.0-pre](https://github.com/xamarin/Essentials/milestone/12)
+### Features
+* New experimental file features have been added. See release notes below.
+
+### Bug Fixes
+* [GH-817](https://github.com/xamarin/Essentials/issues/817) Android Idiom Crash on disposed object
+* [GH-808](https://github.com/xamarin/Essentials/issues/808) Don't Strip URL fragments from Browser OpenAsync
+* [GH-800](https://github.com/xamarin/Essentials/issues/800) Emailing with multiple file attachments on Android fails
+* [GH-788](https://github.com/xamarin/Essentials/issues/788) Emailing on pre-n Android devices with attachments fail
+* [GH-794](https://github.com/xamarin/Essentials/issues/794) Fix for iOS Launch.OpenAsync crash with spaces in URL
+* [GH-740](https://github.com/xamarin/Essentials/issues/740) Possible crash on iOS geolocation null reference
+* [GH-745](https://github.com/xamarin/Essentials/issues/745) Ensure return of full Android device size
+* [GH-771](https://github.com/xamarin/Essentials/issues/771) Ensure correct return of PlatformRemove in SecureStorage
+* [GH-776](https://github.com/xamarin/Essentials/issues/776) Cleanup UWP VM for DeviceType.Virtual
+* [GH-786](https://github.com/xamarin/Essentials/issues/786) Ensure android playback speed is always 1 on Android
+* [GH-510](https://github.com/xamarin/Essentials/issues/510) Additional Null checks for UWP mainview
+
+### Experimental Features - Updates
+* [GH-425](https://github.com/xamarin/Essentials/issues/425) Add file to share API
+* [GH-601](https://github.com/xamarin/Essentials/issues/601) Add file to launcher API
+
 ## [1.1.0](https://github.com/xamarin/Essentials/milestone/12)
 ### Features
 * [GH-126](https://github.com/xamarin/Essentials/issues/126) Detect Shake API (part of accelerometer)
