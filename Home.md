@@ -8,6 +8,7 @@ Welcome to the wiki!  Here you will find essential links to help contribute to t
 - [Roadmap](Roadmap)
 
 # Development & Contribution
+- [Platform Support](Platform-Support)
 - [Issue Label Descriptions](Issue-Labels)
 - [Documenting Code](Documenting-your-code-with-mdoc)
 - [Feature Support (Device vs Simulator)](Feature-Support)
