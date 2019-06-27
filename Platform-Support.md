@@ -1,6 +1,6 @@
 Successful open source requires the strong participation of several parties. We want to make clear who is expected to maintain the different pieces of this project, and track the current status of each Xamarin.Essentials platform backend.
 
-Repository Maintainer: Microsoft Components Team<br/>
+Repository Maintainer: Microsoft - Xamarin Components Team<br/>
 Program Manager: [James Montemagno](mailto:jamont@microsoft.com)<br/>
 
 Microsoft fully supports Xamarin.Essentials core features.
