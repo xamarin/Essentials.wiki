@@ -3,7 +3,7 @@ Successful open source requires the strong participation of several parties. We 
 Repository Maintainer: Microsoft Components Team<br/>
 Program Manager: [James Montemagno](mailto:jamont@microsoft.com)<br/>
 
-Microsoft fully supports Xamarin.Exxentials core features.
+Microsoft fully supports Xamarin.Essentials core features.
 
 | **Platform Backend** | **Status**    | **Supported By**      |
 | -------------------- | ------------- | --------------------- |
