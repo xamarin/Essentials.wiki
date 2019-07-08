@@ -2,9 +2,14 @@
 Below you will find detailed release notes for Xamarin.Essentials.
 
 ## [1.2.0](https://github.com/xamarin/Essentials/milestone/14)
-### Features
+
+Includes everything from `1.2.0-pre` as well as:
+
 ### Bug Fixes
-### Experimental Features - Updates
+* [GH-823](https://github.com/xamarin/Essentials/pull/823) Put in check for iOS 12 to use new openurlasync method
+* [GH-825](https://github.com/xamarin/Essentials/pull/825) Updated GeolocationRequest.shared.cs to correct power setting comment
+* [GH-829](https://github.com/xamarin/Essentials/pull/829) Fixes #807 Put TrySetResult
+* [GH-832](https://github.com/xamarin/Essentials/pull/832) Made ShareActivityItemSource members readonly.
 
 ## [1.2.0-pre](https://github.com/xamarin/Essentials/milestone/14)
 ### Features
