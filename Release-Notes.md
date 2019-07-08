@@ -1,6 +1,11 @@
 ## Release Notes
 Below you will find detailed release notes for Xamarin.Essentials.
 
+## [1.2.0](https://github.com/xamarin/Essentials/milestone/14)
+### Features
+### Bug Fixes
+### Experimental Features - Updates
+
 ## [1.2.0-pre](https://github.com/xamarin/Essentials/milestone/14)
 ### Features
 * New experimental file features have been added. See release notes below.
