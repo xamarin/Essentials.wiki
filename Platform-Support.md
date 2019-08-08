@@ -15,6 +15,7 @@ Microsoft fully supports Xamarin.Essentials core features.
 | UWP                  | Stable        | Microsoft             |
 | watchOS                | Under Development - [PR](https://github.com/xamarin/Essentials/pull/827)       | Microsoft             |
 
+See the [documentation](https://docs.microsoft.com/xamarin/essentials/platform-feature-support) for official platform & feature support.
 
 ## Status
 
