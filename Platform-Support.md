@@ -10,10 +10,10 @@ Microsoft fully supports Xamarin.Essentials core features.
 | Android              | Stable        | Microsoft             |
 | iOS                  | Stable        | Microsoft             |
 | macOS                | Under Development - [PR](https://github.com/xamarin/Essentials/pull/653)       | Microsoft             |
-| Tizen                | Under Development -  [PR](https://github.com/xamarin/Essentials/pull/555)        | Third Party - Samsung |
-| tvOS                | Under Development - [PR](https://github.com/xamarin/Essentials/pull/827)       | Microsoft             |
+| Tizen                | Preview        | Third Party - Samsung |
+| tvOS                | Preview      | Microsoft             |
 | UWP                  | Stable        | Microsoft             |
-| watchOS                | Under Development - [PR](https://github.com/xamarin/Essentials/pull/827)       | Microsoft             |
+| watchOS                | Preview      | Microsoft             |
 
 See the [documentation](https://docs.microsoft.com/xamarin/essentials/platform-feature-support) for official platform & feature support.
 
